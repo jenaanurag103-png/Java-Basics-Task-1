@@ -48,7 +48,7 @@ Open a terminal in the project root.
 Compile all programs:
 
 ```bash
-javac -d out src/*.java
+javac -d out *.java
 ```
 
 Run any program by using its class name. For example:
